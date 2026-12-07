@@ -43,7 +43,7 @@ function renderNotes(notes) {
     body.className = "note-text";
     body.textContent = note.text;
     const timestamp = document.createElement("small");
-    timestamp.textContent = note.created_at;
+    timestamp.textContent = note.created_at + " UTC";
     item.append(body, timestamp);
     list.append(item);
   }
